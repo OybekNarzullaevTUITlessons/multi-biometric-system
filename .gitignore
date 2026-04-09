@@ -1,0 +1,5 @@
+/venv/
+/media/
+/pretrained_models/
+/audio_cache/
+__pycache__
